@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REvil Site - Terminal de Segurança</title>
+    <style>
+        /* CSS com estilo sombrio e industrial de Resident Evil */
+        body {
+            background-color: #0c0c0c;
+            color: #d1d1d1;
+            font-family: 'Courier New', Courier, monospace;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Painel de Alerta */
+        .warning-banner {
+            background-color: #7a0000;
+            color: #ffffff;
+            text-align: center;
+            padding: 15px;
+            font-weight: bold;
+            border-bottom: 4px solid #ff0000;
+            letter-spacing: 2px;
+            animation: piscar 2s infinite alternate;
+        }
+
+        @keyframes piscar {
+            0% { background-color: #5a0000; }
+            100% { background-color: #990000; }
+        }
+
+        header {
+            text-align: center;
+            padding: 30px 20px;
+            background: linear-gradient(180deg, #151515 0%, #0c0c0c 100%);
+            border-bottom: 2px solid #333;
+        }
+
+        /* Imagem do Selo fornecida pelo link */
+        .logo-umbrella {
+            max-width: 150px;
+            height: auto;
+            border: 2px solid #555;
+            border-radius: 8px;
+            margin-bottom: 15px;
+            box-shadow: 0 0 15px rgba(255, 0, 0, 0.4);
+        }
+
+        header h1 {
+            color: #e51b1b;
+            margin: 5px 0;
+            font-size: 2.5rem;
+            text-transform: uppercase;
+            text-shadow: 2px 2px #000;
+        }
+
+        header p {
+            color: #8a8a8a;
+            font-style: italic;
+        }
+
+        /* Sistema de Abas Interativas simples usando CSS/JS */
+        nav {
+            background-color: #111;
+            padding: 10px;
+            text-align: center;
+            border-bottom: 2px solid #e51b1b;
+        }
+
+        nav a {
+            color: #aaa;
+            text-decoration: none;
+            padding: 10px 15px;
+            font-weight: bold;
+            display: inline-block;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #ff0000;
+            background-color: #222;
+        }
+
+        main {
+            max-width: 900px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: #121212;
+            border: 1px solid #222;
+            box-shadow: 0 0 20px rgba(0,0,0,0.8);
+        }
+
+        section {
+            margin-bottom: 40px;
+            padding-bottom: 20px;
+            border-bottom: 1px dashed #333;
+        }
+
+        h2 {
+            color: #e51b1b;
+            border-left: 5px solid #ff0000;
+            padding-left: 10px;
+            text-transform: uppercase;
+        }
+
+        h3 {
+            color: #ff9900;
+        }
+
+        ul {
+            list-style-type: square;
+        }
+
+        li {
+            margin-bottom: 12px;
+            line-height: 1.6;
+        }
+
+        li strong {
+            color: #ffffff;
+        }
+
+        /* Botão Interativo */
+        .btn-terminal {
+            background-color: #222;
+            color: #00ff00;
+            border: 2px solid #00ff00;
+            padding: 12px 24px;
+            font-family: inherit;
+            font-size: 1rem;
+            cursor: pointer;
+            display: block;
+            margin: 20px auto;
+            transition: all 0.3s;
+            text-transform: uppercase;
+            box-shadow: 0 0 10px rgba(0, 255, 0, 0.2);
+        }
+
+        .btn-terminal:hover {
+            background-color: #00ff00;
+            color: #000;
+            box-shadow: 0 0 20px rgba(0, 255, 0, 0.6);
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #555;
+            font-size: 0.8rem;
+            border-top: 1px solid #222;
+            background-color: #080808;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="warning-banner">
+        ⚠️ BIOHAZARD WARNING: RESTRICTED ACCESS // LEVEL 4 CLEARANCE REQUIRED ⚠️
+    </div>
+
+    <header>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwepv3TI3_--flce-GXSQTCrCit2eu85KFrviOMwO4lA&s=10" alt="REvil Site Banner" class="logo-umbrella">
+        <h1>REvil Site</h1>
+        <p>Acessando banco de dados confidencial da Umbrella Corporation...</p>
+    </header>
+
+    <nav>
+        <a href="#personagens"> [PERSONAGENS] </a>
+        <a href="#curiosidades"> [ARQUIVOS DELETADOS] </a>
+        <a href="#origem"> [ORIGEM DO INCIDENTE] </a>
+        <a href="#cronologia"> [LINHA DO TEMPO] </a>
+    </nav>
+
+    <main>
+
+        <button class="btn-terminal" onclick="descriptografar()">🔐 Descriptografar Arquivos do Sistema</button>
+
+        <section id="personagens">
+            <h2>1. Protagonistas e Antagonistas: As Grandes Faces de Resident Evil</h2>
+            <p>O sucesso duradouro de Resident Evil não se deve apenas aos seus monstros, mas sim ao carisma e à evolução de seus personagens. A franquia estabeleceu figuras que se tornaram verdadeiros ícones da cultura pop, divididas entre a busca pela sobrevivência e a ambição bioterrorista.</p>
+            
+            <h3>Os Defensores da Humanidade</h3>
+            <ul>
+                <li><strong>Chris Redfield e Jill Valentine:</strong> Os membros originais dos S.T.A.R.S. introduzidos no primeiro jogo. Enquanto Jill se destacou por sua resiliência e habilidades de arrombamento e tática (enfrentando o implacável Nemesis), Chris evoluiu de um agente policial para um líder militar de elite na B.S.A.A., focado em erradicar o bioterrorismo global.</li>
+                <li><strong>Leon S. Kennedy e Claire Redfield:</strong> Apresentados no caos de Raccoon City em 1998. Leon, em seu pior primeiro dia de trabalho como policial, transformou-se em um agente federal de alto microscópio do governo americano. Claire, que começou como uma estudante universitária em busca do irmão, tornou-se uma ativista de direitos humanos ligada à organização TerraSave.</li>
+            </ul>
+
+            <h3>A Sombra da Umbrella</h3>
+            <ul>
+                <li><strong>Albert Wesker:</strong> O arqui-inimigo da franquia. Com seus óculos escuros onipresentes e postura fria, Wesker começou como o capitão traidor dos S.T.A.R.S., mas revelou-se um cientista brilhante com complexo de deus, aprimorado por vírus que lhe concederam capacidades sobre-humanas. Ele permanece como a mente mais influente na lore do jogo.</li>
+            </ul>
+        </section>
+
+        <section id="curiosidades">
+            <h2>2. Curiosidades e Segredos: O que Ficou de Fora dos Jogos</h2>
+            <p>Os bastidores do desenvolvimento de Resident Evil são repletos de conceitos descartados, ideias recicladas e segredos que mostram como a franquia poderia ter sido completamente diferente do que conhecemos hoje.</p>
+
+            <h3>O Lendário Resident Evil 1.5</h3>
+            <p>O caso mais famoso de cancelamento na franquia é o de Resident Evil 1.5. Esta era a versão inicial de Resident Evil 2, que estava cerca de 65-80% concluída. O jogo trazia cenários de delegacia muito mais modernos e uma protagonista diferente chamada Elza Walker (uma motociclista que acabou substituída por Claire Redfield). O produtor Shinji Mikami decidiu descartar o projeto por considerá-lo artisticamente insatisfatório, reiniciando o desenvolvimento do zero.</p>
+            
+            <h3>De Jogo de Terror a Hack 'n Slash</h3>
+            <p>Você sabia que a franquia Devil May Cry nasceu de uma tentativa de criar Resident Evil 4? O diretor Hideki Kamiya tentou criar um jogo de ação estilizada com um protagonista chamado Tony, que possuía habilidades sobre-humanas explicadas por biologia celular. A equipe percebeu que o clima estava afastado demais do terror de sobrevivência, e o projeto foi transformado em uma nova propriedade intelectual da Capcom, estrelando Dante.</p>
+        </section>
+
+        <section id="origem">
+            <h2>3. A Origem do Survival Horror: O Legado de 1996</h2>
+            <p>Em 22 de março de 1996, a Capcom lançava para o PlayStation um título que não apenas definiria uma franquia, mas batizaria um gênero inteiro: Resident Evil (conhecido no Japão como Biohazard).</p>
+
+            <h3>As Inspirações Científicas e Cinematográficas</h3>
+            <p>Embora parecesse revolucionário, o jogo bebeu diretamente de fontes anteriores. A maior influência mecânica e estrutural veio de Sweet Home (1989), um RPG de terror da própria Capcom para o NES, que se passava em uma mansão, tinha gerenciamento de inventário limitado e telas de transição de portas. No cinema, a atmosfera foi fortemente inspirada nos filmes de zumbis de George A. Romero e no terror claustrofóbico de clássicos como O Iluminado.</p>
+            
+            <h3>O Nascimento de um Termo</h3>
+            <p>Foi na campanha de marketing deste título que o termo "Survival Horror" foi cunhado e impresso na tela de abertura do jogo. A proposta era clara: o foco não era o combate desenfreado, mas sim a escassez de recursos, a resolução de quebra-cabeças complexos e a constante sensação de vulnerabilidade em um ambiente hostil.</p>
+        </section>
+
+        <section id="cronologia">
+            <h2>4. Linha do Tempo e Guia de Ordem Cronológica para Iniciantes</h2>
+            <p>Para compreender a narrativa sem nós na cabeça, siga a ordem correta dos eventos:</p>
+            <ul>
+                <li><strong>Resident Evil 0 (Julho de 1998)</strong> – Mostra os eventos que antecederam o desastre na mansão, focando na recruta Rebecca Chambers.</li>
+                <li><strong>Resident Evil (Julho de 1998)</strong> – O incidente original na Mansão Spencer com a equipe Alpha dos S.T.A.R.S.</li>
+                <li><strong>Resident Evil 3: Nemesis (1ª Metade) (Setembro de 1998)</strong> – Jill Valentine tenta escapar de Raccoon City 24h antes do segundo jogo.</li>
+                <li><strong>Resident Evil 2 (Setembro de 1998)</strong> – O colapso total de Raccoon City sob a perspectiva de Leon e Claire.</li>
+                <li><strong>Resident Evil 3: Nemesis (2ª Metade) (Outubro de 1998)</strong> – A conclusão da fuga de Jill após os eventos de Leon e Claire.</li>
+                <li><strong>Resident Evil: Code: Veronica (Dezembro de 1998)</strong> – Claire continua a busca por Chris em uma ilha-prisão.</li>
+                <li><strong>Resident Evil 4 (2004)</strong> – Leon resgata a filha do presidente enfrentando o parasita Las Plagas.</li>
+                <li><strong>Resident Evil 5 (2009)</strong> – Chris Redfield investiga armas biológicas na África.</li>
+                <li><strong>Resident Evil 6 (2012–2013)</strong> – Crise bioterrorista global narrada em quatro campanhas interligadas.</li>
+                <li><strong>Resident Evil 7: Biohazard (2017)</strong> – Mudança para primeira pessoa com Ethan Winters na Louisiana.</li>
+                <li><strong>Resident Evil Village (2021)</strong> – Continuação direta da jornada de Ethan em uma vila sombria da Europa.</li>
+                <li><strong>Resident Evil Requiem (2026)</strong> – Trama de investigação policial com dois protagonistas de volta às ruínas de Raccoon City.</li>
+            </ul>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>⚠️ PROPRIEDADE DA UMBRELLA CORP. TODOS OS DIREITOS RESERVADOS. — ANO 2026</p>
+    </footer>
+
+    <script>
+        function descriptografar() {
+            alert("SISTEMA ALERTA: Arquivos descriptografados com sucesso. Bem-vindo, Agente.");
+            document.body.style.color = "#00ff00"; // Muda a cor das fontes secundárias para verde estilo terminal
+        }
+    </script>
+
+</body>
+</html>
